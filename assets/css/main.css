@@ -255,6 +255,8 @@ h6 {
 .navmenu .social-links a:hover {
   color: var(--contrast-color);
   background: var(--accent-color);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
 }
 
 .navmenu ul {
@@ -306,6 +308,7 @@ h6 {
 .navmenu .active,
 .navmenu .active:focus {
   color: var(--nav-dropdown-hover-color);
+  transform: translateX(10px);
 }
 
 .navmenu .active i,
@@ -548,14 +551,14 @@ section,
 
 @media (max-width: 991px) {
   .hero .hero-content {
-    padding: 60px 30px;
+    padding: 20px 30px;
     text-align: center;
   }
 }
 
 @media (max-width: 576px) {
   .hero .hero-content {
-    padding: 40px 20px;
+    padding: 10px 20px;
   }
 }
 
@@ -679,6 +682,8 @@ section,
 .hero .hero-actions .btn.btn-primary:hover {
   background-color: transparent;
   color: var(--accent-color);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(6, 92, 194, 0.25);
 }
 
 .hero .hero-actions .btn.btn-outline {
@@ -691,6 +696,8 @@ section,
   background-color: var(--accent-color);
   color: var(--contrast-color);
   border-color: var(--accent-color);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(6, 92, 194, 0.25);
 }
 
 .hero .social-links {
