@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Index - Style Bootstrap Template</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <title>Nikhil Verma — Senior Software Engineer | Ruby on Rails, React + MobX &amp; Agentic AI</title>
+  <meta name="description" content="Portfolio of Nikhil Verma, Senior Software Engineer with 3.8 years of production experience in Ruby on Rails, React.js + MobX, PostgreSQL, Python/FastAPI, and Agentic AI systems.">
+  <meta name="keywords" content="Nikhil Verma, Senior Software Engineer, Ruby on Rails, React, MobX, Full Stack Developer, PostgreSQL, FastAPI, LangGraph, MCP, Agentic AI, RentEase">
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
@@ -15,7 +15,7 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -26,55 +26,54 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Style
-  * Template URL: https://bootstrapmade.com/style-bootstrap-portfolio-template/
-  * Updated: Jul 02 2025 with Bootstrap v5.3.7
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
 
 <body class="index-page">
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
 
   <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+    <div class="container d-flex align-items-center justify-content-between">
 
-      <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.webp" alt=""> -->
-        <!-- Uncomment the line below if you also wish to use an text logo -->
-        <!-- <h1 class="sitename">Style</h1>  -->
+      <a href="#hero" class="logo topbar-brand d-flex align-items-center gap-2">
+        <img src="assets/img/profile/profile1.PNG" alt="Nikhil Verma" class="topbar-avatar">
+        <span class="sitename">Nikhil Verma</span>
       </a>
 
       <nav id="navmenu" class="navmenu">
 
-        <div class="profile-img">
-          <img src="assets/img/profile/profile1.PNG" alt="" class="img-fluid rounded-circle">
+        <div class="profile-img d-lg-none">
+          <img src="assets/img/profile/profile1.PNG" alt="Nikhil Verma" class="img-fluid rounded-circle">
         </div>
 
-        <a href="index.html" class="logo d-flex align-items-center justify-content-center active">
-          <!-- Uncomment the line below if you also wish to use an image logo -->
-          <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <a href="#hero" class="logo d-flex d-lg-none align-items-center justify-content-center active">
           <h1 class="sitename">Nikhil Verma</h1>
         </a>
 
-        <div class="social-links text-center">
-          <a href="https://www.linkedin.com/in/nikhil-verma-726006235" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <div class="social-links text-center d-lg-none">
+          <a href="https://www.linkedin.com/in/nikhil-verma-726006235" class="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/nikhilverma787" class="github" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
         </div>
 
         <ul>
-          <li><a href="#hero">Home</a></li>
+          <li><a href="#hero" class="active">Home</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#resume">Resume</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#services">Services</a></li>
-
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#services">Capabilities</a></li>
           <li><a href="#contact">Contact</a></li>
+          <li class="d-lg-none mt-2"><a href="assets/pdf/Nikhil_Verma.pdf" download="Nikhil_Verma.pdf">Download Resume (PDF)</a></li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
+
+      <div class="topbar-actions d-flex align-items-center gap-2">
+        <a href="https://github.com/nikhilverma787" target="_blank" rel="noopener noreferrer" class="topbar-icon-btn d-none d-lg-inline-flex" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/nikhil-verma-726006235" target="_blank" rel="noopener noreferrer" class="topbar-icon-btn d-none d-lg-inline-flex" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="assets/pdf/Nikhil_Verma.pdf" download="Nikhil_Verma.pdf" class="topbar-resume-btn d-none d-sm-inline-flex">
+          <i class="bi bi-file-earmark-arrow-down"></i> Resume
+        </a>
+        <i class="mobile-nav-toggle d-lg-none bi bi-list" role="button" tabindex="0" aria-label="Toggle navigation"></i>
+      </div>
 
     </div>
   </header>
@@ -89,28 +88,37 @@
 
           <div class="col-lg-6 hero-content" data-aos="fade-right" data-aos-delay="100">
             <div class="content-wrapper">
-              <h1 class="hero-title">Full Stack <span class="typed" data-typed-items="Developer, ROR Expert, React Specialist"></span></h1>
-              <p class="lead">I am a Full Stack Developer with 3.5+ years of experience specializing in Ruby on Rails, React.js, PostgreSQL, and CI/CD deployment. I build scalable APIs and dynamic user interfaces.</p>
+              <div class="hero-status-badge">
+                <span class="hero-status-dot"></span>
+                <span>Open to Senior RoR &middot; React &middot; Python / AI Roles</span>
+              </div>
+              <h1 class="hero-title">Senior Software <span class="typed" data-typed-items="Engineer, RoR &amp; React + MobX Specialist, Agentic AI Architect, Full-Stack Builder"></span></h1>
+              <p class="lead">Senior Software Engineer with 3.8 years of production experience (May 2023 &ndash; Dec 2026) in Ruby on Rails, React.js + MobX, and PostgreSQL&mdash;also building multi-language backends (Python/FastAPI, TypeScript) and production Agentic AI systems with LangGraph and MCP.</p>
 
               <div class="hero-stats" data-aos="fade-up" data-aos-delay="200">
                 <div class="stat-item">
-                  <span class="stat-number">6+</span>
-                  <span class="stat-label">Projects</span>
+                  <span class="stat-number">3.8</span>
+                  <span class="stat-label">Years Experience</span>
                 </div>
                 <div class="stat-item">
-                  <span class="stat-number">3.5+</span>
-                  <span class="stat-label">Years Experience</span>
+                  <span class="stat-number">3</span>
+                  <span class="stat-label">Shriffle Platforms</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-number">2</span>
+                  <span class="stat-label">Flagship AI &amp; Rails MVPs</span>
                 </div>
               </div>
 
               <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
                 <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                <a href="assets/pdf/Nikhil_Verma.pdf" class="btn btn-outline" download="Nikhil_Verma.pdf"><i class="bi bi-download me-1"></i> Download Resume</a>
                 <a href="#contact" class="btn btn-outline">Get In Touch</a>
               </div>
 
               <div class="social-links" data-aos="fade-up" data-aos-delay="400">
-                <a href="https://www.linkedin.com/in/nikhil-verma-726006235" target="_blank"><i class="bi bi-linkedin"></i></a>
-                <a href="https://github.com/nikhilverma787" target="_blank"><i class="bi bi-github"></i></a>
+                <a href="https://www.linkedin.com/in/nikhil-verma-726006235" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="https://github.com/nikhilverma787" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
               </div>
             </div>
           </div>
@@ -120,18 +128,18 @@
               <div class="floating-elements">
                 <div class="floating-card card-1" data-aos="zoom-in" data-aos-delay="300">
                   <i class="bi bi-server"></i>
-                  <span>Backend Architecture</span>
+                  <span>Rails 8 &amp; PostgreSQL</span>
                 </div>
                 <div class="floating-card card-2" data-aos="zoom-in" data-aos-delay="400">
                   <i class="bi bi-code-slash"></i>
-                  <span>Full-Stack Development</span>
+                  <span>React + MobX UI</span>
                 </div>
                 <div class="floating-card card-3" data-aos="zoom-in" data-aos-delay="500">
-                  <i class="bi bi-rocket"></i>
-                  <span>CI/CD & Deployment</span>
+                  <i class="bi bi-cpu"></i>
+                  <span>Agentic AI &amp; MCP</span>
                 </div>
               </div>
-              <img src="assets/img/profile/profile1.PNG" alt="Portfolio Hero" class="img-fluid hero-main-image">
+              <img src="assets/img/profile/profile1.PNG" alt="Nikhil Verma Portrait" class="img-fluid hero-main-image">
               <div class="image-overlay"></div>
             </div>
           </div>
@@ -147,7 +155,7 @@
       <!-- Section Title -->
       <div class="container section-title">
         <h2>About</h2>
-        <p>Discover my professional journey, technical expertise, and the solutions I build.</p>
+        <p>3.8 years of production Ruby on Rails delivery evolved into multi-tenant system design and Agentic AI.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -157,7 +165,7 @@
           <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
             <div class="profile-image-wrapper">
               <div class="profile-image">
-                <img src="assets/img/profile/profile1.PNG" alt="Profile" class="img-fluid">
+                <img src="assets/img/profile/profile1.PNG" alt="Nikhil Verma" class="img-fluid">
               </div>
               <div class="signature-section">
                 <h3 style="font-family: 'Caveat', 'Brush Script MT', cursive; font-size: 2.5rem; color: var(--heading-color); margin-bottom: 15px; font-weight: normal;">Nikhil Verma</h3>
@@ -168,11 +176,10 @@
           <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
             <div class="about-content">
               <div class="intro">
-                <h2>Hi, I'm a Senior Software Engineer</h2>
-                <p>I have 3.5+ years of professional experience as a Full-Stack Developer at Shriffle Technologies Pvt. Ltd., working extensively with Ruby on Rails (RoR) and React to build, enhance, and deliver scalable, production-ready web applications. I have been continuously involved in active projects without spending a single day on the bench.</p>
-                <p>I have hands-on experience integrating multiple payment gateways and payment methods within a single web application, including payment flows, transaction handling, success/failure scenarios, callbacks, webhooks, and status management. I have also worked on SSO and authentication integrations.</p>
-                <p>My experience includes developing REST APIs, integrating external services, and designing database schemas and application architecture for complex business requirements. I take ownership of challenging requirements and focus on delivering reliable, high-quality solutions that create real business value.</p>
-                <p>I am highly adaptable to integrating AI into my daily workflow. By leveraging AI and Large Language Models (LLMs) like GitHub Copilot and Claude, I enhance my development speed, streamline problem-solving, and deliver smooth, high-quality solutions even faster. I am also adaptive in nature, capable of working seamlessly across various backend environments including Python and Node.js, and always strive to deliver my best work.</p>
+                <h2>Hi, I'm Nikhil Verma — Senior Software Engineer</h2>
+                <p>With <strong>3.8 years</strong> of continuous production experience (May 2023 &ndash; Dec 2026) at <strong>Shriffle Technologies Pvt. Ltd.</strong>, my core engineering foundation is built on <strong>Ruby on Rails (RoR)</strong>, <strong>React.js with MobX</strong>, and <strong>PostgreSQL</strong>. Across Shriffle's internal platforms, I contributed <strong>1.8+ years</strong> on enterprise security and Global Single Sign-On (GSSO/IdP) on <strong>Clario TAP</strong>, integrated multi-rail FinTech payment gateways (ACH, EFT, FluidPay) with webhooks on <strong>GivingFire</strong>, and built interactive 3D Shopify product customization with Three.js and WebGL on <strong>Vu Customs</strong>.</p>
+                <p>Alongside my work at Shriffle, I architect independent full-stack and <strong>Agentic AI MVPs</strong> using <strong>Ruby on Rails 8</strong>, <strong>Python (FastAPI)</strong>, and <strong>TypeScript</strong>&mdash;spanning multi-tenant PostgreSQL Row-Level Security (<strong>RentEase</strong>), stateful <strong>LangGraph</strong> tool-calling pipelines, authenticated <strong>Model Context Protocol (MCP)</strong> servers, token-budgeted context pruning, and zero-polling two-way Telegram push webhooks (<strong>PA-AI-Agent</strong>).</p>
+                <p>Whether working in Rails APIs, MobX-driven React interfaces, or asynchronous AI agent runtimes, I take full ownership from database schema design and security boundaries to automated CI/CD, <strong>AWS cloud services</strong>, and production root-cause resolution.</p>
               </div>
 
               <div class="skills-grid">
@@ -180,48 +187,48 @@
                   <div class="skill-icon">
                     <i class="bi bi-server"></i>
                   </div>
-                  <h4>Backend (ROR)</h4>
-                  <p>Building robust APIs and backend logic with Ruby on Rails and PostgreSQL</p>
+                  <h4>Ruby on Rails &amp; PostgreSQL</h4>
+                  <p>Scalable Rails 8 APIs, Pundit authorization, Row-Level Security (RLS), Solid Queue, payments &amp; SSO</p>
                 </div>
                 <div class="skill-item" data-aos="zoom-in" data-aos-delay="450">
                   <div class="skill-icon">
                     <i class="bi bi-code-slash"></i>
                   </div>
-                  <h4>Frontend (React)</h4>
-                  <p>Creating dynamic and interactive user interfaces using React.js</p>
+                  <h4>React + MobX Frontend</h4>
+                  <p>Reactive MobX stores, TypeScript, Tailwind CSS, Bootstrap, and 3D WebGL experiences with Three.js</p>
                 </div>
                 <div class="skill-item" data-aos="zoom-in" data-aos-delay="500">
                   <div class="skill-icon">
-                    <i class="bi bi-rocket"></i>
+                    <i class="bi bi-cpu"></i>
                   </div>
-                  <h4>CI/CD & Deployment</h4>
-                  <p>Deploying applications seamlessly with modern CI/CD practices</p>
+                  <h4>Agentic AI &amp; Python</h4>
+                  <p>LangGraph workflows, MCP servers, FastAPI, ruby_llm, token budgeting &amp; confirmation guardrails</p>
                 </div>
               </div>
 
               <div class="journey-timeline" data-aos="fade-up" data-aos-delay="300">
                 <div class="timeline-item">
-                  <div class="year">Recent</div>
-                  <div class="description">Full Stack Developer at Shriffle Technology (3.5+ Years)</div>
+                  <div class="year">Shriffle</div>
+                  <div class="description">3.8 Years (May 2023 &ndash; Dec 2026) as Senior Software Engineer across Clario TAP (1.8+ yrs), GivingFire &amp; Vu Customs</div>
                 </div>
                 <div class="timeline-item">
-                  <div class="year">Current</div>
-                  <div class="description">Working heavily with ROR, React.js, PostgreSQL, and CI/CD</div>
+                  <div class="year">Personal MVPs</div>
+                  <div class="description">Built RentEase (Rails 8 + PostgreSQL RLS + React/MobX) and PA-AI-Agent (FastAPI + LangGraph + MCP)</div>
                 </div>
                 <div class="timeline-item">
-                  <div class="year">Additional</div>
-                  <div class="description">Python API integration and basic 3.js development</div>
+                  <div class="year">3D &amp; FinTech</div>
+                  <div class="description">Interactive Three.js Shopify customizers, enterprise GSSO/IdP auth, and ACH/EFT/FluidPay/Razorpay flows</div>
                 </div>
               </div>
 
               <div class="cta-section" data-aos="fade-up" data-aos-delay="400">
                 <div class="fun-fact">
-                  <span class="emoji">🚀</span>
-                  <span class="text">Senior Software Engineer at Shriffle Technologies</span>
+                  <i class="bi bi-patch-check-fill" style="color: var(--accent-color); font-size: 1.15rem;"></i>
+                  <span class="text">Senior Software Engineer &middot; Shriffle Technologies Pvt. Ltd.</span>
                 </div>
                 <div class="action-buttons">
                   <a href="#portfolio" class="btn btn-primary">View My Work</a>
-                  <a href="assets/pdf/NikhilCV.pdf" class="btn btn-outline" download>Download Resume</a>
+                  <a href="assets/pdf/Nikhil_Verma.pdf" class="btn btn-outline" download="Nikhil_Verma.pdf"><i class="bi bi-download me-1"></i> Resume (PDF)</a>
                 </div>
               </div>
 
@@ -234,8 +241,210 @@
 
     </section><!-- /About Section -->
 
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio resume section">
+      <div class="container section-title">
+        <h2>Portfolio Projects</h2>
+        <p>Core production platforms delivered at Shriffle Technologies followed by personal full-stack and Agentic AI MVPs.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="portfolio-filter-bar" role="tablist" aria-label="Filter projects">
+          <button type="button" class="portfolio-filter-btn active" data-filter="all">All Projects (5)</button>
+          <button type="button" class="portfolio-filter-btn" data-filter="internal">Shriffle Internal Projects (3)</button>
+          <button type="button" class="portfolio-filter-btn" data-filter="mvp">Personal MVPs &amp; AI (2)</button>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="education-section">
+              <div class="education-timeline">
+                <div class="timeline-track"></div>
+
+                <div class="portfolio-group-label" data-group="internal">
+                  <span><i class="bi bi-building-check me-2"></i>Shriffle Technologies &mdash; Core Internal Platforms</span>
+                </div>
+
+                <!-- Internal 1: Clario TAP Platform -->
+                <div class="education-item" data-category="internal" data-aos="slide-up" data-aos-delay="150">
+                  <div class="timeline-marker"></div>
+                  <div class="education-content portfolio-internal">
+                    <div class="project-meta-row">
+                      <span class="project-badge internal"><i class="bi bi-building-check"></i> Shriffle Internal Project &bull; Core Platform</span>
+                      <div class="project-actions">
+                        <a href="https://clario.com/" target="_blank" rel="noopener noreferrer" class="project-action-btn"><i class="bi bi-box-arrow-up-right"></i> Clario</a>
+                      </div>
+                    </div>
+                    <div class="degree-header">
+                      <h3>Clario &mdash; TAP Platform</h3>
+                      <span class="year">1.8+ Years</span>
+                    </div>
+                    <h4 class="institution">Internal Production Platform at Shriffle Technologies</h4>
+                    <p>Long-term core engineering on the TAP enterprise platform, owning full-stack feature delivery, enterprise identity integrations, maintenance, and deep cross-stack debugging.</p>
+                    <ul class="achievements">
+                      <li>Built and maintained core enterprise modules using <strong>Ruby on Rails, React.js, JavaScript, and PostgreSQL</strong>.</li>
+                      <li>Integrated <strong>GSSO (Global Single Sign-On)</strong> with enterprise SSO/IdP portals for secure authenticated access.</li>
+                      <li>Led root-cause analysis (RCA) and shipped maintainable fixes across Rails backend workflows, PostgreSQL queries, and React UIs.</li>
+                    </ul>
+                    <div class="project-stack">
+                      <span class="project-tech-pill">Ruby on Rails</span>
+                      <span class="project-tech-pill">React.js</span>
+                      <span class="project-tech-pill">PostgreSQL</span>
+                      <span class="project-tech-pill">REST APIs</span>
+                      <span class="project-tech-pill">GSSO / IdP</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Internal 2: GivingFire -->
+                <div class="education-item" data-category="internal" data-aos="slide-up" data-aos-delay="200">
+                  <div class="timeline-marker"></div>
+                  <div class="education-content portfolio-internal">
+                    <div class="project-meta-row">
+                      <span class="project-badge internal"><i class="bi bi-credit-card"></i> Shriffle Internal Project &bull; FinTech</span>
+                      <div class="project-actions">
+                        <a href="https://www.givingfire.com/" target="_blank" rel="noopener noreferrer" class="project-action-btn"><i class="bi bi-box-arrow-up-right"></i> GivingFire</a>
+                      </div>
+                    </div>
+                    <div class="degree-header">
+                      <h3>GivingFire &mdash; Payment Platform</h3>
+                      <span class="year">6 Months</span>
+                    </div>
+                    <h4 class="institution">Internal FinTech Platform at Shriffle Technologies</h4>
+                    <p>Owned multi-channel payment gateway integrations, asynchronous webhook workflows, and UI modernization on a live production payment platform.</p>
+                    <ul class="achievements">
+                      <li>Integrated multiple payment rails&mdash;including <strong>ACH, EFT, and FluidPay</strong>&mdash;in a production Ruby on Rails &amp; PostgreSQL application.</li>
+                      <li>Implemented end-to-end transaction lifecycles covering callbacks, webhooks, failure recovery, and payment status tracking.</li>
+                      <li>Redesigned application interfaces using a modern <strong>Bootstrap</strong> template while resolving backend and UI defects.</li>
+                    </ul>
+                    <div class="project-stack">
+                      <span class="project-tech-pill">Ruby on Rails</span>
+                      <span class="project-tech-pill">React.js</span>
+                      <span class="project-tech-pill">PostgreSQL</span>
+                      <span class="project-tech-pill">ACH / EFT / FluidPay</span>
+                      <span class="project-tech-pill">Webhooks</span>
+                      <span class="project-tech-pill">Bootstrap</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Internal 3: Vu Customs -->
+                <div class="education-item" data-category="internal" data-aos="slide-up" data-aos-delay="250">
+                  <div class="timeline-marker"></div>
+                  <div class="education-content portfolio-internal">
+                    <div class="project-meta-row">
+                      <span class="project-badge internal"><i class="bi bi-box"></i> Shriffle Internal Project &bull; 3D Commerce</span>
+                      <div class="project-actions">
+                        <a href="https://vucustom.com/" target="_blank" rel="noopener noreferrer" class="project-action-btn"><i class="bi bi-box-arrow-up-right"></i> Vu Customs</a>
+                      </div>
+                    </div>
+                    <div class="degree-header">
+                      <h3>Vu Customs &mdash; 3D Product Customization</h3>
+                      <span class="year">7+ Months</span>
+                    </div>
+                    <h4 class="institution">Internal Shopify &amp; 3D Commerce Project at Shriffle Technologies</h4>
+                    <p>Engineered interactive 3D product customization workflows combining Shopify e-commerce with custom JavaScript and Three.js rendering logic.</p>
+                    <ul class="achievements">
+                      <li>Implemented dynamic Three.js structural behavior for 3D components, real-time image rendering, text overlays, and surface positioning.</li>
+                      <li>Integrated Shopify storefront workflows to support live customized product ordering.</li>
+                    </ul>
+                    <div class="project-stack">
+                      <span class="project-tech-pill">JavaScript (ES6+)</span>
+                      <span class="project-tech-pill">Three.js / WebGL</span>
+                      <span class="project-tech-pill">Shopify</span>
+                      <span class="project-tech-pill">HTML5 / CSS3</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="portfolio-group-label" data-group="mvp">
+                  <span><i class="bi bi-cpu me-2"></i>Personal Engineering Initiatives &mdash; System Design &amp; Agentic AI</span>
+                </div>
+
+                <!-- Personal MVP 1: RentEase -->
+                <div class="education-item" data-category="mvp" data-aos="slide-up" data-aos-delay="300">
+                  <div class="timeline-marker"></div>
+                  <div class="education-content portfolio-flagship">
+                    <div class="project-meta-row">
+                      <span class="project-badge flagship"><i class="bi bi-star-fill"></i> Personal MVP &bull; Rails 8 + React MobX</span>
+                      <div class="project-actions">
+                        <a href="https://rentease-19pp.onrender.com" target="_blank" rel="noopener noreferrer" class="project-action-btn primary"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+                        <a href="https://github.com/nikhilverma787/Rentease" target="_blank" rel="noopener noreferrer" class="project-action-btn"><i class="bi bi-github"></i> GitHub</a>
+                      </div>
+                    </div>
+                    <div class="degree-header">
+                      <h3>RentEase &mdash; Multi-Property Household &amp; Occupancy Platform</h3>
+                      <span class="year">Personal MVP</span>
+                    </div>
+                    <h4 class="institution">Personal System Design Initiative &bull; Live on Render</h4>
+                    <p>Models real-world rentals around <strong>Households and Occupancies</strong> ("One Household, One Login") rather than rigid individual tenant accounts&mdash;allowing landlords to configure dynamic document requirements, versioned policies, and UPI/QR billing with zero code changes while preserving complete historical and financial integrity.</p>
+                    <ul class="achievements">
+                      <li><strong>Multi-Tenant Defense-in-Depth:</strong> Enforced PostgreSQL Row-Level Security (<code>ENABLE/FORCE ROW LEVEL SECURITY</code> on all 17 property-owned tables with a non-owner <code>NOBYPASSRLS</code> role), <code>acts_as_tenant</code> scoping, Pundit policies, and append-only <code>audit_logs</code>.</li>
+                      <li><strong>Financial &amp; History Integrity:</strong> Stored all monetary amounts in integer paise with immutable issued bill snapshots, manual payment verification queues, and preserved move-out, unit transfer, and document resubmission versions.</li>
+                      <li><strong>Isolated AI Helper:</strong> Integrated optional <code>ruby_llm</code> (Groq / Gemini) with strictly scoped calculator and public FAQ tools&mdash;zero database, R2 storage, or resident record access.</li>
+                      <li><strong>Production Quality:</strong> Full Docker Compose stack (PostgreSQL, Rails 8 API, Solid Queue, React + MobX + TypeScript frontend) backed by RSpec, RuboCop, Vitest, and Playwright tests.</li>
+                    </ul>
+                    <div class="project-stack">
+                      <span class="project-tech-pill">Ruby on Rails 8</span>
+                      <span class="project-tech-pill">React + TypeScript + MobX</span>
+                      <span class="project-tech-pill">PostgreSQL RLS</span>
+                      <span class="project-tech-pill">Pundit</span>
+                      <span class="project-tech-pill">Solid Queue</span>
+                      <span class="project-tech-pill">RSpec &amp; RuboCop</span>
+                      <span class="project-tech-pill">ruby_llm</span>
+                      <span class="project-tech-pill">Docker</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Personal MVP 2: Personal AI Assistant (PA-AI-Agent) -->
+                <div class="education-item" data-category="mvp" data-aos="slide-up" data-aos-delay="350">
+                  <div class="timeline-marker"></div>
+                  <div class="education-content portfolio-flagship">
+                    <div class="project-meta-row">
+                      <span class="project-badge flagship"><i class="bi bi-cpu-fill"></i> Personal MVP &bull; Agentic AI + FastAPI</span>
+                      <div class="project-actions">
+                        <a href="https://github.com/nikhilverma787/Personal-AI-Assistant-Telegram-notification-support" target="_blank" rel="noopener noreferrer" class="project-action-btn primary"><i class="bi bi-github"></i> GitHub Repo</a>
+                      </div>
+                    </div>
+                    <div class="degree-header">
+                      <h3>Personal AI Assistant (PA-AI-Agent)</h3>
+                      <span class="year">Personal MVP</span>
+                    </div>
+                    <h4 class="institution">Personal Agentic AI Initiative &bull; Modular-Monolith &amp; Clean Architecture</h4>
+                    <p>An end-to-end agentic productivity assistant built with <strong>Clean Architecture</strong>, <strong>FastAPI</strong>, stateful <strong>LangGraph</strong> workflows, an authenticated <strong>MCP Server</strong>, <strong>Two-Way Telegram Push Webhooks</strong>, and a reactive <strong>React + TypeScript + MobX + Tailwind CSS</strong> workspace.</p>
+                    <ul class="achievements">
+                      <li><strong>Stateful LangGraph &amp; Token Budgeting:</strong> Multi-step tool chaining (<code>list_tasks &rarr; complete_task</code>), context-window pruning, per-run token budgets visible in Chat &amp; Activity, anti-hallucination action guard, and confirmation gates for destructive actions.</li>
+                      <li><strong>Two-Way Telegram Push Webhook:</strong> Instant push messaging (<code>POST /api/v1/telegram/webhook</code>) with zero idle polling, durable PostgreSQL <code>SKIP LOCKED</code> retry/dead-letter lifecycle, phone <code>YES</code>/<code>NO</code> confirmations, and Cloudflare Worker 1-minute reminder crons.</li>
+                      <li><strong>Authenticated MCP &amp; Strict CI/CD:</strong> Streamable HTTP <code>/mcp</code> tool server alongside GitHub Actions CI running Ruff, strict Mypy, Pytest (unit, contract, Postgres integration), ESLint/TypeScript/Vitest, and Playwright E2E specs.</li>
+                    </ul>
+                    <div class="project-stack">
+                      <span class="project-tech-pill">Python / FastAPI</span>
+                      <span class="project-tech-pill">LangGraph</span>
+                      <span class="project-tech-pill">MCP Server</span>
+                      <span class="project-tech-pill">React + TS + MobX</span>
+                      <span class="project-tech-pill">PostgreSQL (SKIP LOCKED)</span>
+                      <span class="project-tech-pill">Telegram Webhooks</span>
+                      <span class="project-tech-pill">GitHub Actions CI</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Portfolio Section -->
+
     <!-- Skills Section -->
     <section id="skills" class="skills section">
+
+      <div class="container section-title">
+        <h2>Technical Skills</h2>
+        <p>Production-tested tools across Ruby on Rails, React + TypeScript, PostgreSQL, AWS cloud services, and Agentic AI.</p>
+      </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
@@ -247,13 +456,14 @@
                   <div class="skill-card">
                     <div class="skill-header">
                       <i class="bi bi-code-slash"></i>
-                      <h3>Frontend Development</h3>
+                      <h3>Frontend Architecture</h3>
                     </div>
                     <div class="badge-list mt-3 d-flex flex-wrap gap-2">
-                      <div class="skill-badge">HTML5 & CSS3</div>
-                      <div class="skill-badge">JavaScript (ES6+)</div>
                       <div class="skill-badge">React.js</div>
-                      <div class="skill-badge">Three.js</div>
+                      <div class="skill-badge">MobX</div>
+                      <div class="skill-badge">TypeScript</div>
+                      <div class="skill-badge">JavaScript (ES6+)</div>
+                      <div class="skill-badge">Three.js &amp; WebGL</div>
                       <div class="skill-badge">Tailwind CSS</div>
                       <div class="skill-badge">Bootstrap</div>
                     </div>
@@ -264,15 +474,15 @@
                   <div class="skill-card">
                     <div class="skill-header">
                       <i class="bi bi-server"></i>
-                      <h3>Backend Development</h3>
+                      <h3>Backend &amp; Databases</h3>
                     </div>
                     <div class="badge-list mt-3 d-flex flex-wrap gap-2">
-                      <div class="skill-badge">Ruby on Rails (RoR)</div>
-                      <div class="skill-badge">PostgreSQL</div>
-                      <div class="skill-badge">Python</div>
+                      <div class="skill-badge">Ruby on Rails (Rails 8)</div>
+                      <div class="skill-badge">PostgreSQL (RLS / SKIP LOCKED)</div>
+                      <div class="skill-badge">Python (FastAPI)</div>
                       <div class="skill-badge">Node.js</div>
-                      <div class="skill-badge">RESTful APIs</div>
-                      <div class="skill-badge">Payment Integrations</div>
+                      <div class="skill-badge">Pundit &amp; Solid Queue</div>
+                      <div class="skill-badge">Payments &amp; GSSO/SSO</div>
                     </div>
                   </div><!-- End Backend Card -->
                 </div>
@@ -280,31 +490,34 @@
                 <div class="col-md-6" data-aos="flip-left" data-aos-delay="400">
                   <div class="skill-card">
                     <div class="skill-header">
-                      <i class="bi bi-tools"></i>
-                      <h3>Frameworks &amp; Tools</h3>
+                      <i class="bi bi-cpu"></i>
+                      <h3>Agentic AI &amp; Protocols</h3>
                     </div>
                     <div class="badge-list mt-3 d-flex flex-wrap gap-2">
-                      <div class="skill-badge">Git & GitHub</div>
-                      <div class="skill-badge">Postman</div>
-                      <div class="skill-badge">Razorpay API</div>
-                      <div class="skill-badge">VS Code</div>
-                      <div class="skill-badge">Webpack / Vite</div>
+                      <div class="skill-badge">LangGraph Workflows</div>
+                      <div class="skill-badge">MCP Server</div>
+                      <div class="skill-badge">ruby_llm (Gemini / Groq)</div>
+                      <div class="skill-badge">Token Budgeting &amp; Guardrails</div>
+                      <div class="skill-badge">Two-Way Webhooks</div>
+                      <div class="skill-badge">GitHub Copilot &amp; Claude</div>
                     </div>
-                  </div><!-- End Design Card -->
+                  </div><!-- End Agentic AI Card -->
                 </div>
 
                 <div class="col-md-6" data-aos="flip-left" data-aos-delay="500">
                   <div class="skill-card">
                     <div class="skill-header">
                       <i class="bi bi-cloud"></i>
-                      <h3>Cloud &amp; DevOps</h3>
+                      <h3>Testing, Cloud &amp; DevOps</h3>
                     </div>
                     <div class="badge-list mt-3 d-flex flex-wrap gap-2">
-                      <div class="skill-badge">Docker</div>
-                      <div class="skill-badge">DigitalOcean</div>
-                      <div class="skill-badge">Heroku</div>
-                      <div class="skill-badge">Render</div>
-                      <div class="skill-badge">CI/CD Pipelines</div>
+                      <div class="skill-badge">AWS Services</div>
+                      <div class="skill-badge">Docker &amp; Compose</div>
+                      <div class="skill-badge">GitHub Actions CI/CD</div>
+                      <div class="skill-badge">RSpec &amp; RuboCop</div>
+                      <div class="skill-badge">Pytest / Vitest / Playwright</div>
+                      <div class="skill-badge">DigitalOcean / Render / Heroku</div>
+                      <div class="skill-badge">Cloudflare Pages &amp; Workers</div>
                     </div>
                   </div><!-- End DevOps Card -->
                 </div>
@@ -314,8 +527,8 @@
 
           <div class="col-lg-4">
             <div class="skills-summary" data-aos="fade-left" data-aos-delay="200">
-              <h3>Professional Expertise</h3>
-              <p>I focus on building scalable, maintainable, and future-ready solutions using modern frameworks and robust backend architectures.</p>
+              <h3>RoR, React &amp; Python Stack</h3>
+              <p>Rooted in Ruby on Rails and React + MobX, expanding across Python (FastAPI) and TypeScript to engineer multi-tenant backends and stateful Agentic AI workflows.</p>
 
               <div class="summary-stats">
                 <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
@@ -323,23 +536,22 @@
                     <i class="bi bi-trophy"></i>
                   </div>
                   <div class="stat-info">
-                    <span class="stat-number">3.5+</span>
-                    <span class="stat-label">Years Experience</span>
+                    <span class="stat-number">3.8</span>
+                    <span class="stat-label">Years Production Experience</span>
                   </div>
                 </div>
-
-
               </div>
 
               <div class="skills-badges" data-aos="fade-up" data-aos-delay="600">
                 <h4>Core Technologies</h4>
                 <div class="badge-list">
                   <div class="skill-badge">Ruby on Rails</div>
-                  <div class="skill-badge">React.js</div>
+                  <div class="skill-badge">React + MobX</div>
                   <div class="skill-badge">PostgreSQL</div>
-                  <div class="skill-badge">CI/CD</div>
-                  <div class="skill-badge">GitHub Copilot</div>
-                  <div class="skill-badge">Claude & LLMs</div>
+                  <div class="skill-badge">FastAPI / Python</div>
+                  <div class="skill-badge">LangGraph &amp; MCP</div>
+                  <div class="skill-badge">AWS &amp; Docker</div>
+                  <div class="skill-badge">RSpec &amp; CI/CD</div>
                 </div>
               </div>
             </div><!-- End Skills Summary -->
@@ -356,7 +568,7 @@
       <!-- Section Title -->
       <div class="container section-title">
         <h2>Resume</h2>
-        <p>Discover my professional journey, technical expertise, and the solutions I build.</p>
+        <p>3.8 years of continuous software engineering at Shriffle Technologies paired with independent system-design MVPs and MCA/B.Sc. Computer Science credentials.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -366,25 +578,25 @@
             <div class="experience-section">
               <div class="section-header">
                 <h2><i class="bi bi-briefcase"></i> Professional Journey</h2>
-                <p class="section-subtitle">My professional track record of building and maintaining production-ready software systems.</p>
+                <p class="section-subtitle">Production engineering ownership and independent architecture builds.</p>
               </div>
 
               <div class="experience-cards">
                 <div class="experience-card" data-aos="zoom-in" data-aos-delay="300">
                   <div class="card-header">
                     <div class="role-info">
-                      <h3>Full Stack Developer</h3>
-                      <h4>Shriffle Technology</h4>
+                      <h3>Senior Software Engineer</h3>
+                      <h4>Shriffle Technologies Pvt. Ltd. &middot; Indore</h4>
                     </div>
-                    <span class="duration">May 2023 - Present</span>
+                    <span class="duration">May 2023 &ndash; Dec 2026 (3.8 Yrs)</span>
                   </div>
                   <div class="card-body">
-                    <p>I have been working as a full stack developer focusing heavily on ROR and React.js. My work involves designing scalable backend APIs and responsive user interfaces.</p>
+                    <p>Full-stack engineering ownership across Shriffle's internal enterprise, FinTech, and Shopify 3D platforms using Ruby on Rails, React.js, and PostgreSQL.</p>
                     <ul class="achievements">
-                      <li>Built and scaled Ruby on Rails backend systems with PostgreSQL databases</li>
-                      <li>Developed interactive frontend features using React.js</li>
-                      <li>Set up robust CI/CD deployment pipelines</li>
-                      <li>Integrated external APIs using Python</li>
+                      <li><strong>Clario TAP (1.8+ Years):</strong> Built Rails &amp; React modules, REST APIs, and enterprise GSSO/IdP authentication workflows.</li>
+                      <li><strong>GivingFire (6 Months):</strong> Integrated ACH, EFT, and FluidPay gateways with webhooks, callbacks, and Bootstrap UIs.</li>
+                      <li><strong>Vu Customs (7+ Months):</strong> Engineered Three.js / WebGL 3D product customization integrated with Shopify.</li>
+                      <li>Led cross-stack root-cause analysis (RCA), Docker containerization, and CI/CD cloud deployments across <strong>AWS</strong>, DigitalOcean, Heroku, and Render.</li>
                     </ul>
                   </div>
                 </div>
@@ -392,18 +604,16 @@
                 <div class="experience-card" data-aos="zoom-in" data-aos-delay="400">
                   <div class="card-header">
                     <div class="role-info">
-                      <h3>Creator & Full Stack Developer</h3>
-                      <h4>Personal Project — Custom Dudes</h4>
+                      <h3>Independent Systems &amp; AI Builder</h3>
+                      <h4>Personal Flagship MVPs (GitHub)</h4>
                     </div>
-                    <span class="duration">Personal Project</span>
+                    <span class="duration">2 Flagship MVPs</span>
                   </div>
                   <div class="card-body">
-                    <p>The platform supports Razorpay payments and offers plain, printed, and customizable T-shirt products, with an interactive customization experience built using React.js and Three.js.</p>
+                    <p>Designed and shipped independent MVPs across Ruby on Rails 8 and Python (FastAPI) to master multi-tenant database isolation and Agentic AI architecture.</p>
                     <ul class="achievements">
-                      <li><strong>Frontend:</strong> React.js, Three.js</li>
-                      <li><strong>Backend:</strong> Ruby on Rails</li>
-                      <li><strong>Database:</strong> PostgreSQL</li>
-                      <li><strong>Deployment:</strong> DigitalOcean</li>
+                      <li><strong>RentEase:</strong> Rails 8 API + React/TypeScript/MobX rental platform enforced by PostgreSQL Row-Level Security (RLS across 17 tables), Pundit, Solid Queue, and RSpec.</li>
+                      <li><strong>PA-AI-Agent:</strong> Clean Architecture FastAPI + LangGraph (token budgeting) + MCP Server + PostgreSQL (<code>SKIP LOCKED</code>) + Two-Way Telegram Webhook + GitHub Actions CI.</li>
                     </ul>
                   </div>
                 </div>
@@ -415,7 +625,7 @@
             <div class="education-section">
               <div class="section-header">
                 <h2><i class="bi bi-mortarboard"></i> Academic Excellence</h2>
-                <p class="section-subtitle">My academic background and educational qualifications.</p>
+                <p class="section-subtitle">Formal computer science degrees and downloadable resume.</p>
               </div>
 
               <div class="education-timeline">
@@ -425,11 +635,11 @@
                   <div class="timeline-marker"></div>
                   <div class="education-content">
                     <div class="degree-header">
-                      <h3>Master of Computer Application</h3>
-                      <span class="year">Oct 2021 - June 2023</span>
+                      <h3>Master of Computer Applications (MCA)</h3>
+                      <span class="year">Oct 2021 &ndash; Jun 2023</span>
                     </div>
-                    <h4 class="institution">School of Computer, IPS Academy (RGPV)</h4>
-                    <p>Secured 7.6 CGPA. Core focus on advanced computer applications, software engineering, and system design.</p>
+                    <h4 class="institution">IPS Academy, School of Computer (RGPV)</h4>
+                    <p>Secured <strong>7.6 / 10 CGPA</strong>. Core focus on software engineering, relational database systems, and full-stack architecture.</p>
                   </div>
                 </div>
 
@@ -438,10 +648,10 @@
                   <div class="education-content">
                     <div class="degree-header">
                       <h3>Bachelor of Science (Computer Science)</h3>
-                      <span class="year">July 2018 - June 2021</span>
+                      <span class="year">Jul 2018 &ndash; Jun 2021</span>
                     </div>
-                    <h4 class="institution">Shri Vaishnav Vidyapeeth of Vishwavidyalaya</h4>
-                    <p>Secured 7.5 CGPA. Built a strong foundation in computer science principles, data structures, and algorithms.</p>
+                    <h4 class="institution">Shri Vaishnav Vidyapeeth Vishwavidyalaya</h4>
+                    <p>Secured <strong>7.5 / 10 CGPA</strong>. Built strong fundamentals in algorithms, data structures, OOP, and web development.</p>
                   </div>
                 </div>
 
@@ -450,12 +660,18 @@
                   <div class="education-content">
                     <div class="degree-header">
                       <h3>Higher Secondary Education (12th)</h3>
-                      <span class="year">2017 - 2018</span>
+                      <span class="year">2017 &ndash; 2018</span>
                     </div>
                     <h4 class="institution">Mar Thoma Public School, Indore (MPBSE)</h4>
-                    <p>Secured 63%.</p>
+                    <p>Completed senior secondary education (63%).</p>
                   </div>
                 </div>
+              </div>
+
+              <div class="mt-4 d-flex flex-wrap gap-2">
+                <a href="assets/pdf/Nikhil_Verma.pdf" class="btn btn-primary" download="Nikhil_Verma.pdf">
+                  <i class="bi bi-file-earmark-arrow-down me-1"></i> Download Resume (PDF)
+                </a>
               </div>
             </div>
           </div>
@@ -470,8 +686,8 @@
 
       <!-- Section Title -->
       <div class="container section-title">
-        <h2>Services</h2>
-        <p>Discover my professional journey, technical expertise, and the solutions I build.</p>
+        <h2>Engineering Capabilities</h2>
+        <p>End-to-end backend, frontend, FinTech integration, and Agentic AI expertise ready for production product teams.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -484,9 +700,8 @@
               <div class="icon">
                 <i class="bi bi-stack"></i>
               </div>
-              <h3>Full-Stack Development</h3>
-              <p>Building scalable and interactive web applications using React.js on the frontend and Ruby on Rails for robust backend logic.</p>
-              
+              <h3>Full-Stack RoR &amp; React + MobX</h3>
+              <p>Building scalable web applications combining Ruby on Rails 8 APIs with clean, reactive React + MobX TypeScript interfaces.</p>
             </div>
           </div><!-- End Service Item -->
 
@@ -494,11 +709,10 @@
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="service-item">
               <div class="icon">
-                <i class="bi bi-shield-check"></i>
+                <i class="bi bi-cpu"></i>
               </div>
-              <h3>API Design & Integration</h3>
-              <p>Developing secure, high-performance REST APIs and seamlessly integrating third-party external services and webhooks.</p>
-              
+              <h3>Agentic AI &amp; MCP Workflows</h3>
+              <p>Designing stateful LangGraph agents, Streamable HTTP MCP servers, token-budgeted context pruning, and confirmation-gated AI tools.</p>
             </div>
           </div><!-- End Service Item -->
 
@@ -508,9 +722,8 @@
               <div class="icon">
                 <i class="bi bi-graph-up"></i>
               </div>
-              <h3>Payment Gateways</h3>
-              <p>Hands-on experience integrating multiple multi-channel payment gateways in a single application (including Razorpay), handling complex transaction flows, callbacks, and status management.</p>
-              
+              <h3>Payment Gateways &amp; Webhooks</h3>
+              <p>Integrating multi-channel payment gateways (ACH, EFT, FluidPay, Razorpay, integer-paise billing) with reliable callback and status handling.</p>
             </div>
           </div><!-- End Service Item -->
 
@@ -518,11 +731,10 @@
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <div class="service-item">
               <div class="icon">
-                <i class="bi bi-cpu"></i>
+                <i class="bi bi-database-lock"></i>
               </div>
-              <h3>Database Architecture</h3>
-              <p>Designing optimized relational database schemas and complex application architectures using PostgreSQL for demanding business needs.</p>
-              
+              <h3>PostgreSQL &amp; Multi-Tenancy</h3>
+              <p>Architecting relational schemas with defense-in-depth PostgreSQL Row-Level Security (RLS), <code>SKIP LOCKED</code> queues, and append-only audit logs.</p>
             </div>
           </div><!-- End Service Item -->
 
@@ -530,11 +742,10 @@
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="service-item">
               <div class="icon">
-                <i class="bi bi-cloud-arrow-up"></i>
+                <i class="bi bi-shield-check"></i>
               </div>
-              <h3>Deployment & CI/CD</h3>
-              <p>Deploying and maintaining production environments on platforms like DigitalOcean, Heroku, and Render with robust CI/CD pipelines.</p>
-              
+              <h3>API Design &amp; SSO Auth</h3>
+              <p>Delivering clean REST APIs across Ruby, Python (FastAPI), and TypeScript alongside Global Single Sign-On (GSSO/IdP) authentication.</p>
             </div>
           </div><!-- End Service Item -->
 
@@ -542,11 +753,10 @@
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
             <div class="service-item">
               <div class="icon">
-                <i class="bi bi-gear"></i>
+                <i class="bi bi-cloud-arrow-up"></i>
               </div>
-              <h3>SSO & Authentication</h3>
-              <p>Implementing secure Single Sign-On (SSO) and robust authentication mechanisms to enable seamless user access across applications.</p>
-              
+              <h3>Docker, Testing &amp; CI/CD</h3>
+              <p>Automated RSpec, RuboCop, Pytest, Vitest, and Playwright E2E pipelines with Docker Compose across AWS, DigitalOcean, Render, Heroku, and Cloudflare.</p>
             </div>
           </div><!-- End Service Item -->
 
@@ -556,107 +766,13 @@
 
     </section><!-- /Services Section -->
 
-    <!-- Portfolio Section -->
-<section id="portfolio" class="portfolio resume section">
-  <div class="container section-title">
-    <h2>Portfolio Projects</h2>
-    <p>A detailed timeline of my professional and personal projects, highlighting my technical contributions.</p>
-  </div>
-
-  <div class="container" data-aos="fade-up" data-aos-delay="100">
-    <div class="row justify-content-center">
-      <div class="col-lg-10">
-        <div class="education-section">
-          <div class="education-timeline">
-            <div class="timeline-track"></div>
-
-            <div class="education-item" data-aos="slide-up" data-aos-delay="200">
-              <div class="timeline-marker"></div>
-              <div class="education-content">
-                <div class="degree-header">
-                  <h3>TAP Platform</h3>
-                  <span class="year">1.5+ Years</span>
-                </div>
-                <h4 class="institution">Clario <a href="https://clario.com/" target="_blank" style="margin-left: 5px; font-size: 14px; color: var(--accent-color);"><i class="bi bi-box-arrow-up-right"></i></a> (Client Project at Shriffle)</h4>
-                <p>Currently working on the TAP platform for Clario on behalf of Shriffle, contributing to feature development, integrations, maintenance, and solving complex technical and business problems.</p>
-                <ul class="achievements" style="margin-top: 15px; padding-left: 20px;">
-                  <li style="margin-bottom: 8px;">Worked extensively on the TAP platform, contributing to multiple features and technical improvements.</li>
-                  <li style="margin-bottom: 8px;">Integrated GSSO (Global Single Sign-On) with company SSO/IdP portals.</li>
-                  <li style="margin-bottom: 8px;">Investigated and resolved complex technical issues across different areas of the application.</li>
-                  <li style="margin-bottom: 8px;">Took ownership of assigned problems and worked toward reliable, maintainable solutions in a large-scale production application.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="education-item" data-aos="slide-up" data-aos-delay="300">
-              <div class="timeline-marker"></div>
-              <div class="education-content">
-                <div class="degree-header">
-                  <h3>VU Customs — 3D Customization</h3>
-                  <span class="year">7+ Months</span>
-                </div>
-                <h4 class="institution">VU Customs <a href="https://vucustom.com/" target="_blank" style="margin-left: 5px; font-size: 14px; color: var(--accent-color);"><i class="bi bi-box-arrow-up-right"></i></a> (Client Project at Shriffle)</h4>
-                <p>Worked on VU Customs on behalf of Shriffle, focusing on Shopify development, JavaScript business logic, and 3D product customization using Three.js.</p>
-                <ul class="achievements" style="margin-top: 15px; padding-left: 20px;">
-                  <li style="margin-bottom: 8px;">Developed and implemented complex business logic using JavaScript and Three.js for interactive 3D product customization.</li>
-                  <li style="margin-bottom: 8px;">Developed the structural behavior of 3D components, including image rendering, text rendering, and positioning.</li>
-                  <li style="margin-bottom: 8px;">Worked with Shopify to implement and support e-commerce functionality.</li>
-                  <li style="margin-bottom: 8px;">Improved understanding of 3D rendering, WebGL concepts, and interactive product visualization workflows.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="education-item" data-aos="slide-up" data-aos-delay="400">
-              <div class="timeline-marker"></div>
-              <div class="education-content">
-                <div class="degree-header">
-                  <h3>GivingFire — Payment Platform</h3>
-                  <span class="year">6 Months</span>
-                </div>
-                <h4 class="institution">GivingFire <a href="https://www.givingfire.com/" target="_blank" style="margin-left: 5px; font-size: 14px; color: var(--accent-color);"><i class="bi bi-box-arrow-up-right"></i></a> (Client Project at Shriffle)</h4>
-                <p>First major professional project executed under Shriffle, gaining hands-on experience in solving real-world technical and business challenges autonomously.</p>
-                <ul class="achievements" style="margin-top: 15px; padding-left: 20px;">
-                  <li style="margin-bottom: 8px;">Integrated and supported multiple payment gateway solutions, including ACH, EFT, and FluidPay.</li>
-                  <li style="margin-bottom: 8px;">Implemented payment-related business logic and handled different payment processing requirements.</li>
-                  <li style="margin-bottom: 8px;">Redesigned and improved the application UI using a new Bootstrap-based template.</li>
-                  <li style="margin-bottom: 8px;">Identified and resolved multiple technical and business-related issues across the application.</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="education-item" data-aos="slide-up" data-aos-delay="500">
-              <div class="timeline-marker"></div>
-              <div class="education-content">
-                <div class="degree-header">
-                  <h3>Custom Dudes</h3>
-                  <span class="year">End-to-End Dev</span>
-                </div>
-                <h4 class="institution">Personal Project</h4>
-                <p>The platform supports Razorpay payments and offers plain, printed, and customizable T-shirt products, with an interactive customization experience built using React.js and Three.js.</p>
-                <ul class="achievements" style="margin-top: 15px; padding-left: 20px;">
-                  <li style="margin-bottom: 8px;"><strong>Frontend:</strong> React.js, Three.js</li>
-                  <li style="margin-bottom: 8px;"><strong>Backend:</strong> Ruby on Rails</li>
-                  <li style="margin-bottom: 8px;"><strong>Database:</strong> PostgreSQL</li>
-                  <li style="margin-bottom: 8px;"><strong>Deployment:</strong> DigitalOcean</li>
-                </ul>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section><!-- /Portfolio Section -->
-
-    
     <!-- Contact Section -->
     <section id="contact" class="contact section light-background">
 
       <!-- Section Title -->
       <div class="container section-title">
         <h2>Contact</h2>
-        <p>Discover my professional journey, technical expertise, and the solutions I build.</p>
+        <p>Open to Senior Software Engineer, Ruby on Rails, and Full-Stack (RoR + React + Python) roles in India or remotely.</p>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -665,16 +781,16 @@
           <div class="col-lg-5">
             <div class="info-box" data-aos="fade-up" data-aos-delay="200">
               <h3>Contact Info</h3>
-              <p>Feel free to reach out for collaborations, opportunities, or just to say hello!</p>
+              <p>Reach out directly for engineering interviews, technical roles, or architecture discussions.</p>
 
               <div class="info-item" data-aos="fade-up" data-aos-delay="300">
                 <div class="icon-box">
                   <i class="bi bi-geo-alt"></i>
                 </div>
                 <div class="content">
-                  <h4>Our Location</h4>
-                  <p>201 Tapeshwari Bagh</p>
-                  <p>Indore (MP)</p>
+                  <h4>Location</h4>
+                  <p>Indore, Madhya Pradesh, India</p>
+                  <p>Available for Remote / Hybrid / Relocation</p>
                 </div>
               </div>
 
@@ -684,7 +800,7 @@
                 </div>
                 <div class="content">
                   <h4>Phone Number</h4>
-                  <p>+91 7879776867</p>
+                  <p><a href="tel:+917879776867" style="color: inherit;">+91 7879776867</a></p>
                 </div>
               </div>
 
@@ -694,7 +810,7 @@
                 </div>
                 <div class="content">
                   <h4>Email Address</h4>
-                  <p>nikhilvermapremverma@gmail.com</p>
+                  <p><a href="mailto:nikhilvermapremverma@gmail.com" style="color: inherit;">nikhilvermapremverma@gmail.com</a></p>
                 </div>
               </div>
 
@@ -703,8 +819,11 @@
                   <i class="bi bi-linkedin"></i>
                 </div>
                 <div class="content">
-                  <h4>LinkedIn</h4>
-                  <p><a href="https://www.linkedin.com/in/nikhil-verma-726006235" target="_blank" style="color: inherit; text-decoration: none;">nikhil-verma-726006235</a></p>
+                  <h4>LinkedIn &amp; GitHub</h4>
+                  <p>
+                    <a href="https://www.linkedin.com/in/nikhil-verma-726006235" target="_blank" rel="noopener noreferrer" style="color: inherit;">LinkedIn Profile</a> &middot;
+                    <a href="https://github.com/nikhilverma787" target="_blank" rel="noopener noreferrer" style="color: inherit;">github.com/nikhilverma787</a>
+                  </p>
                 </div>
               </div>
             </div>
@@ -714,13 +833,20 @@
             <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
               <div style="display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; height: 100%; padding: 40px 20px;">
                 <i class="bi bi-envelope-paper" style="font-size: 4rem; color: var(--accent-color); margin-bottom: 20px;"></i>
-                <h3>Let's Work Together</h3>
-                <p style="margin-bottom: 30px;">I'm currently available for freelance work, client projects, and new opportunities. Click below to draft an email directly to me!</p>
-                <a href="mailto:nikhilvermapremverma@gmail.com?subject=New%20Inquiry%20from%20Portfolio&body=Hi%20Nikhil,%0A%0AI%20would%20like%20to%20discuss..." class="btn" style="padding: 12px 35px; font-weight: 600; border-radius: 50px; background-color: var(--accent-color); color: var(--contrast-color); text-decoration: none; font-size: 1.1rem; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
-                  <i class="bi bi-send" style="margin-right: 8px;"></i> Draft Email
-                </a>
+                <h3>Let's Build Together</h3>
+                <p style="margin-bottom: 28px; max-width: 480px;">Currently exploring Senior Software Engineer opportunities in Ruby on Rails, React.js, Python/FastAPI, and Agentic AI systems.</p>
+                <div class="d-flex flex-wrap justify-content-center gap-3">
+                  <a href="mailto:nikhilvermapremverma@gmail.com?subject=Engineering%20Opportunity%20-%20Nikhil%20Verma&body=Hi%20Nikhil,%0A%0AI%20would%20like%20to%20connect%20regarding..." class="btn" style="padding: 12px 30px; font-weight: 600; border-radius: 50px; background-color: var(--accent-color); color: var(--contrast-color); text-decoration: none; font-size: 1rem; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                    <i class="bi bi-send" style="margin-right: 8px;"></i> Draft Email
+                  </a>
+                  <button type="button" id="copyEmailBtn" data-email="nikhilvermapremverma@gmail.com" class="btn" style="padding: 12px 26px; font-weight: 600; border-radius: 50px; border: 1.5px solid var(--accent-color); background: var(--surface-color); color: var(--accent-color); font-size: 1rem;">
+                    <i class="bi bi-clipboard" style="margin-right: 8px;"></i> Copy Email
+                  </button>
+                  <a href="assets/pdf/Nikhil_Verma.pdf" download="Nikhil_Verma.pdf" class="btn" style="padding: 12px 26px; font-weight: 600; border-radius: 50px; border: 1.5px solid var(--heading-color); background: var(--surface-color); color: var(--heading-color); text-decoration: none; font-size: 1rem;">
+                    <i class="bi bi-file-earmark-arrow-down" style="margin-right: 8px;"></i> Resume PDF
+                  </a>
+                </div>
               </div>
-
             </div>
           </div>
 
@@ -735,11 +861,13 @@
   <footer id="footer" class="footer dark-background">
 
     <div class="container">
-      <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Nikhil Verma</strong> <span>All Rights Reserved</span></p>
+      <div class="copyright text-center">
+        <p>&copy; <span>2026</span> <strong class="px-1 sitename">Nikhil Verma</strong> <span>&middot; Senior Software Engineer</span></p>
       </div>
       <div class="social-links d-flex justify-content-center">
-        <a href="https://www.linkedin.com/in/nikhil-verma-726006235" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <a href="https://www.linkedin.com/in/nikhil-verma-726006235" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/nikhilverma787" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="assets/pdf/Nikhil_Verma.pdf" download="Nikhil_Verma.pdf" aria-label="Download Resume"><i class="bi bi-file-earmark-arrow-down"></i></a>
       </div>
 
     </div>
@@ -750,7 +878,8 @@
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
