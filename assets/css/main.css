@@ -499,19 +499,42 @@ section,
   font-size: 36px;
   font-weight: 700;
   padding: 0;
-  line-height: 1px;
-  margin: 0;
+  line-height: 1.25;
+  margin: 0 0 8px 0;
   letter-spacing: 0.5px;
   position: relative;
 }
 
 .section-title h2::after {
   content: "";
-  width: 120px;
-  height: 1px;
+  width: 100px;
+  height: 2px;
   display: inline-block;
+  vertical-align: middle;
   background: var(--accent-color);
-  margin: 10px 10px;
+  margin: 0 0 0 12px;
+}
+
+@media (max-width: 767px) {
+  .section-title {
+    padding-bottom: 34px;
+  }
+
+  .section-title h2 {
+    font-size: 27px;
+    line-height: 1.25;
+  }
+
+  .section-title h2::after {
+    display: block;
+    width: 64px;
+    margin: 10px 0 0 0;
+  }
+
+  .section-title p {
+    font-size: 14.5px;
+    line-height: 1.55;
+  }
 }
 
 .section-title p {
@@ -585,9 +608,21 @@ section,
   }
 }
 
+.hero .hero-title .typed-wrapper {
+  display: block;
+  min-height: 2.4em;
+  line-height: 1.2;
+}
+
 .hero .hero-title .typed {
   color: var(--accent-color);
   position: relative;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .hero .hero-title {
+    font-size: 2.85rem;
+  }
 }
 
 .hero .lead {
@@ -3764,5 +3799,335 @@ main.main {
     z-index: 999;
     background: var(--surface-color);
     color: var(--heading-color);
+  }
+}
+
+/*--------------------------------------------------------------
+# Mobile & Tablet Responsive Polish (320px - 991px)
+--------------------------------------------------------------*/
+html,
+body {
+  overflow-x: clip;
+}
+
+@media (max-width: 991px) {
+  .header {
+    height: 64px;
+    padding: 0 4px;
+  }
+
+  main.main {
+    padding-top: 64px;
+  }
+
+  .section,
+  section {
+    padding: 52px 0;
+    scroll-margin-top: 70px;
+  }
+
+  .hero {
+    padding: 32px 0 44px;
+  }
+
+  .hero .hero-content {
+    padding: 12px 16px !important;
+    text-align: center;
+  }
+
+  .hero .content-wrapper {
+    margin: 0 auto;
+  }
+
+  .hero .hero-actions {
+    justify-content: center;
+  }
+
+  .hero .hero-image {
+    padding: 28px 16px 20px !important;
+  }
+
+  .about .profile-image-wrapper {
+    max-width: 300px;
+    margin: 0 auto 30px;
+    text-align: center;
+  }
+
+  .about .about-content .intro h2 {
+    font-size: 1.55rem;
+  }
+
+  .skills .skills-summary {
+    margin-top: 24px;
+    padding: 24px;
+  }
+
+  .mobile-nav-active .navmenu {
+    width: min(290px, 84vw);
+  }
+
+  .mobile-nav-active .mobile-nav-toggle {
+    position: fixed !important;
+    top: 12px;
+    right: 14px !important;
+    z-index: 1002;
+    background: var(--surface-color);
+    color: var(--heading-color);
+  }
+}
+
+@media (max-width: 767px) {
+  .hero .hero-title {
+    font-size: 2.05rem !important;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+
+  .hero .hero-status-badge {
+    font-size: 11px;
+    padding: 5px 12px;
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.35;
+  }
+
+  .hero .lead {
+    font-size: 0.98rem !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  .hero .hero-stats {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px !important;
+    margin-bottom: 1.75rem !important;
+  }
+
+  .hero .hero-stats .stat-item {
+    padding: 10px 6px !important;
+    background: var(--surface-color);
+    border: 1px solid color-mix(in srgb, var(--accent-color), transparent 84%);
+  }
+
+  .hero .hero-stats .stat-item .stat-number {
+    font-size: 1.35rem !important;
+  }
+
+  .hero .hero-stats .stat-item .stat-label {
+    font-size: 0.72rem !important;
+    line-height: 1.25;
+  }
+
+  .hero .image-container {
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+
+
+  /* Full-width clean Portfolio cards on mobile (no cramped timeline gutter) */
+  .portfolio .education-timeline .timeline-track,
+  .portfolio .education-item .timeline-marker {
+    display: none !important;
+  }
+
+  .portfolio .education-item {
+    padding-left: 0 !important;
+    margin-bottom: 18px;
+  }
+
+  .portfolio .education-content {
+    padding: 18px !important;
+  }
+
+  .portfolio .project-meta-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .portfolio .portfolio-filter-bar {
+    gap: 8px;
+    margin-bottom: 22px;
+  }
+
+  .portfolio-filter-btn {
+    padding: 7px 13px;
+    font-size: 12.5px;
+  }
+
+  .portfolio .portfolio-group-label {
+    margin: 6px 0 14px 0 !important;
+  }
+
+  .portfolio .portfolio-group-label span {
+    font-size: 11.5px;
+    padding: 6px 12px;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .about .about-content .skills-grid {
+    grid-template-columns: 1fr !important;
+    gap: 14px;
+  }
+
+  .skills .skills-grid .skill-card {
+    padding: 20px;
+  }
+
+  .services .service-item {
+    padding: 1.4rem;
+  }
+
+  .contact .info-item {
+    gap: 12px;
+    margin-bottom: 1.25rem;
+    padding: 8px 10px;
+  }
+
+  .contact .info-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: none;
+  }
+
+  .contact .info-item .icon-box {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
+
+  .contact .info-item .icon-box i {
+    font-size: 1.15rem;
+  }
+
+  .contact .info-item .content {
+    min-width: 0;
+  }
+
+  .contact .info-item .content p,
+  .contact .info-item .content a {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 575px) {
+  .header .topbar-brand .sitename {
+    font-size: 17px;
+  }
+
+  .hero .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+    padding: 11px 18px;
+  }
+
+  .about .about-content .cta-section .fun-fact {
+    padding: 12px 14px;
+    border-radius: 14px;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .about .about-content .cta-section .action-buttons .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .resume .education-timeline .timeline-track {
+    left: 0.45rem;
+  }
+
+  .resume .education-timeline .education-item {
+    padding-left: 1.6rem;
+  }
+
+  .resume .education-content,
+  .resume .experience-card {
+    padding: 16px !important;
+  }
+
+  .contact .contact-form > div {
+    padding: 20px 8px !important;
+  }
+
+  .contact .contact-form .btn {
+    width: 100%;
+    max-width: 270px;
+  }
+}
+
+@media (max-width: 399px) {
+  .hero .hero-title {
+    font-size: 1.75rem !important;
+  }
+}
+
+/*--------------------------------------------------------------
+# Live Floating Hero Badges on Mobile & Tablet (Scaled & In-Bounds)
+--------------------------------------------------------------*/
+@media (max-width: 991px) {
+  .hero .hero-image {
+    padding: 28px 18px 34px !important;
+  }
+
+  .hero .image-container {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  .hero .image-overlay {
+    display: block;
+    top: 10px;
+    left: 10px;
+    right: -8px;
+    bottom: -10px;
+    border-radius: 20px;
+  }
+
+  .hero .floating-elements {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    pointer-events: none;
+  }
+
+  .hero .floating-card {
+    position: absolute;
+    pointer-events: auto;
+    padding: 7px 11px !important;
+    border-radius: 11px;
+    font-size: 0.74rem !important;
+    gap: 6px;
+    box-shadow: 0 8px 22px rgba(19, 68, 127, 0.14);
+    border: 1px solid color-mix(in srgb, var(--accent-color), transparent 82%);
+    animation: floatGentle 5s ease-in-out infinite;
+  }
+
+  .hero .floating-card i {
+    font-size: 0.95rem !important;
+  }
+
+  .hero .floating-card.card-1 {
+    top: 6%;
+    left: 4px;
+    animation-delay: 0s;
+  }
+
+  .hero .floating-card.card-2 {
+    top: 54%;
+    right: 4px;
+    animation-delay: 0.9s;
+  }
+
+  .hero .floating-card.card-3 {
+    bottom: 6%;
+    left: 6px;
+    animation-delay: 1.8s;
   }
 }
